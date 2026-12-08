@@ -108,7 +108,7 @@ Find more in **Settings → Plugins → Plugin Market**; to add one manually, en
 **Optional cores (up to 5 verified versions)** · Settings → Updates · Since 0.6.5 stable (first available in 0.6.5-rc.1).
 
 <details>
-<summary>View available cores for Portable 0.9.20</summary>
+<summary>View available cores for Portable 0.9.21</summary>
 
 | Platform | Available cores |
 | --- | --- |
